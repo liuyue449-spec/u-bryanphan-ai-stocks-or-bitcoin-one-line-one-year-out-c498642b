@@ -5,7 +5,8 @@
 [![make.fun reward](https://make.fun/badge/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/liuyue449-spec/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b/reward.svg)](https://make.fun/c/u-bryanphan-ai-stocks-or-bitcoin-one-year-out-c498642b)
 
 An entry for the make.fun competition
-[AI Stocks or Bitcoin: One Line, One Year Out](https://make.fun/c/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b):
+[AI Stocks or Bitcoin: One Line, One Year Out](https://make.fun/c/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)
+([bounty page](https://make.fun/bounty/u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b)):
 one sharp line of 180 characters or fewer that calls whether AI stocks
 or Bitcoin outperforms over the next 12 months, and says why.
 
